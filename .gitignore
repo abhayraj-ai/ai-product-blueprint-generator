@@ -13,3 +13,7 @@ next-env.d.ts
 tsconfig.tsbuildinfo
 .vercel
 .turbo
+
+# Added by repository standards
+node_modules/
+.venv/
